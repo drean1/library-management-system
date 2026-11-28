@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("learning-dotnet")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+79474b02dc13b2207e743fc074a99a607c47c750")]
 [assembly: System.Reflection.AssemblyProductAttribute("learning-dotnet")]
 [assembly: System.Reflection.AssemblyTitleAttribute("learning-dotnet")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
