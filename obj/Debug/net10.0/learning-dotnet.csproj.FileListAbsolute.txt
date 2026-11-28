@@ -1,0 +1,14 @@
+C:\Users\Andrean\learning-dotnet\bin\Debug\net10.0\learning-dotnet.exe
+C:\Users\Andrean\learning-dotnet\bin\Debug\net10.0\learning-dotnet.deps.json
+C:\Users\Andrean\learning-dotnet\bin\Debug\net10.0\learning-dotnet.runtimeconfig.json
+C:\Users\Andrean\learning-dotnet\bin\Debug\net10.0\learning-dotnet.dll
+C:\Users\Andrean\learning-dotnet\bin\Debug\net10.0\learning-dotnet.pdb
+C:\Users\Andrean\learning-dotnet\obj\Debug\net10.0\learning-dotnet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Andrean\learning-dotnet\obj\Debug\net10.0\learning-dotnet.AssemblyInfoInputs.cache
+C:\Users\Andrean\learning-dotnet\obj\Debug\net10.0\learning-dotnet.AssemblyInfo.cs
+C:\Users\Andrean\learning-dotnet\obj\Debug\net10.0\learning-dotnet.csproj.CoreCompileInputs.cache
+C:\Users\Andrean\learning-dotnet\obj\Debug\net10.0\learning-dotnet.dll
+C:\Users\Andrean\learning-dotnet\obj\Debug\net10.0\refint\learning-dotnet.dll
+C:\Users\Andrean\learning-dotnet\obj\Debug\net10.0\learning-dotnet.pdb
+C:\Users\Andrean\learning-dotnet\obj\Debug\net10.0\learning-dotnet.genruntimeconfig.cache
+C:\Users\Andrean\learning-dotnet\obj\Debug\net10.0\ref\learning-dotnet.dll
